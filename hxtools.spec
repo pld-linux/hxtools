@@ -2,7 +2,7 @@ Summary:	Collection of day-to-day tools
 Summary(pl.UTF-8):	Zbiór narzędzi codziennego użytku
 Name:		hxtools
 Version:	20250309
-Release:	1
+Release:	2
 License:	MIT, BSD, LGPL v2.1+, GPL v2+
 Group:		Applications
 Source0:	https://inai.de/files/hxtools/%{name}-%{version}.tar.zst
