@@ -1,16 +1,16 @@
 Summary:	Collection of day-to-day tools
 Summary(pl.UTF-8):	Zbiór narzędzi codziennego użytku
 Name:		hxtools
-Version:	20250309
-Release:	2
+Version:	20251011
+Release:	1
 License:	MIT, BSD, LGPL v2.1+, GPL v2+
 Group:		Applications
 Source0:	https://inai.de/files/hxtools/%{name}-%{version}.tar.zst
-# Source0-md5:	a442cbcb481ff34425aaf904ebfc169a
+# Source0-md5:	c665d1e8f02dd5ccdcab3cbf71668752
 URL:		https://inai.de/projects/hxtools/
 BuildRequires:	autoconf >= 2.50
 BuildRequires:	automake
-BuildRequires:	libHX-devel >= 3.17
+BuildRequires:	libHX-devel >= 5.1
 BuildRequires:	libmount-devel >= 2.19
 # -std=gnu++17
 BuildRequires:	libstdc++-devel >= 6:7
@@ -20,7 +20,8 @@ BuildRequires:	pkgconfig
 BuildRequires:	tar >= 1:1.31
 BuildRequires:	xorg-app-bdftopcf
 BuildRequires:	zstd
-Requires:	libHX >= 3.17
+Requires:	libHX%{?_isa} >= 5.1
+Requires:	libmount%{?_isa} >= 2.19
 Obsoletes:	hxtools-data
 Obsoletes:	hxtools-noarch
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
@@ -57,7 +58,6 @@ rm -rf $RPM_BUILD_ROOT
 
 # tools removed before release
 %{__rm} $RPM_BUILD_ROOT%{_mandir}/man1/extract_f3pod.1
-%{__rm} $RPM_BUILD_ROOT%{_mandir}/man8/xfs_irecover.8
 
 %clean
 rm -rf $RPM_BUILD_ROOT
